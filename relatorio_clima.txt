@@ -1,0 +1,3 @@
+2025-05-04 16:00:01,673 - INFO - Carregando configuração...
+2025-05-04 16:00:01,673 - ERROR - ERRO CRÍTICO: Variável de ambiente OWM_API_KEY não definida.
+2025-05-04 16:00:01,673 - ERROR - Falha ao carregar configurações ou API Key. Abortando.
